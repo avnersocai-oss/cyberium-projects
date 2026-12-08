@@ -1,0 +1,22 @@
+==================================================
+            SLOSSH - ASSESSMENT REPORT            
+==================================================
+ Target Range Scanned   : 172.10.10.0/28
+ SSH Hosts Found        : 10
+ Logins Succeeded       : 10
+ Command Executed (FULL): 6
+ Login Only (LIMITED)   : 4
+--------------------------------------------------
+ FULL access (command ran):
+   - 172.10.10.2  user=linux_admin26  proof=/tmp/slossh_proof.txt
+   - 172.10.10.3  user=cloudops48  proof=/tmp/slossh_proof.txt
+   - 172.10.10.4  user=backup_ops82  proof=/tmp/slossh_proof.txt
+   - 172.10.10.5  user=devops10  proof=/tmp/slossh_proof.txt
+   - 172.10.10.6  user=win_admin46  proof=/tmp/slossh_proof.txt
+   - 172.10.10.7  user=soc_analyst84  proof=/tmp/slossh_proof.txt
+ LIMITED access (login only):
+   - 172.10.10.8  user=it_audit95  (login only - command blocked)
+   - 172.10.10.9  user=it_support73  (login only - command blocked)
+   - 172.10.10.10  user=it_infra87  (login only - command blocked)
+   - 172.10.10.11  user=net_engineer10  (login only - command blocked)
+==================================================

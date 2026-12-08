@@ -1,0 +1,41 @@
+lab.local:53 {
+    hosts {
+        192.168.1.10  linux.lab.local
+        192.168.1.20  tools.lab.local
+        192.168.1.53  dns.lab.local
+        192.168.1.254 router.lab.local
+        172.10.10.14  router-nodes.lab.local
+        172.10.10.2   node01.lab.local
+        172.10.10.3   node02.lab.local
+        172.10.10.4   node03.lab.local
+        172.10.10.5   node04.lab.local
+        172.10.10.6   node05.lab.local
+        172.10.10.7   node06.lab.local
+        172.10.10.8   node07.lab.local
+        172.10.10.9   node08.lab.local
+        172.10.10.10  node09.lab.local
+        172.10.10.11  node10.lab.local
+    }
+    log
+    errors
+}
+
+1.168.192.in-addr.arpa:53 10.10.172.in-addr.arpa:53 {
+    hosts {
+        192.168.1.10  linux.lab.local
+        192.168.1.20  tools.lab.local
+        192.168.1.53  dns.lab.local
+        192.168.1.254 router.lab.local
+        172.10.10.14  router-nodes.lab.local
+        172.10.10.2   node01.lab.local
+        172.10.10.3   node02.lab.local
+        172.10.10.4   node03.lab.local
+        172.10.10.5   node04.lab.local
+        172.10.10.6   node05.lab.local
+        172.10.10.7   node06.lab.local
+        172.10.10.8   node07.lab.local
+        172.10.10.9   node08.lab.local
+        172.10.10.10  node09.lab.local
+        172.10.10.11  node10.lab.local
+    }
+}

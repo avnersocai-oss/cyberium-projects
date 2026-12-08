@@ -1,0 +1,18 @@
+# Forensics carving output / large evidence artifacts (never commit)
+forensics_case_*/
+*.zip
+*.rar
+*.img
+*.raw
+*.mem
+*.vmem
+*.pcap
+*.pcapng
+
+# Real lab secrets (repo ships redacted placeholders only)
+credentials.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,6 +1,7 @@
 #!/bin/bash
 # ==============================================================================
 # Project: HDD & Memory Forensics Automation - Final Project
+# Module: NX212 - Windows Forensics
 # Institution: Cyberium Simulator
 # Student Name: Avner Mori
 # Student ID: s10
